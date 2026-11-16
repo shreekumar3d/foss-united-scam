@@ -32,6 +32,8 @@ The saga starts on 21 October, 2026
   * 6 November, I refute CEO's moderator removal action. No response.
   * 7 November, I formally complain to members of the GB about the "invited talk policy violation" by the CEO of FOSS United.
   * 7 November, I send an email to CEO and the other director who hid the post. Title "Final WARNING to the CEO and Directors of FOSS United". Basically calls out a clear governance problem on which I can take action through government agencies. The next day, I gave them a deadline of 5 PM to step aside. Silence rules even after this.
+  * 16 November, Released LinkedIn campaign to clear my name. This BS has gone on too long from FU, and by now things are so bad that Staff really need a "Stick". [LinkedIn CSR-1 Scam Video](https://www.linkedin.com/feed/update/urn:li:activity:7528160532323819520/). Also [published on my dormant YouTube Channel](https://www.youtube.com/watch?v=Sv_48jNtC5M)
+  * 17 November, 5:15 AM. Preparing for my "Satyaagraha Part 2". Walk from KR Market to Zerodha Tech Office. 9 KM I guess. I've been there, so I know the drill. I'll probably just end up giving a letter to the reception and head back.
 
 Note: the *real* chronology is even more interesting. It's kept under wraps right now for the sake of storytelling. Watch out for the history of this file, and you will see later how things were planned, what point what info became available, and how I am sure of the downfall is the fiends of FOSSU.
 
